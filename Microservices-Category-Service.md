@@ -1,1 +1,0 @@
-Initial Category Service page
